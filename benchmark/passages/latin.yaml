@@ -1,0 +1,171 @@
+- id: lat_001
+  language: Latin
+  script: Latin
+  romanization: null
+  source:
+    author: "Cicero"
+    work: "De Amicitia"
+    section: "6.20"
+    date_range: "44 BCE"
+    genre: "philosophical dialogue"
+  text: "Est enim amicitia nihil aliud nisi omnium divinarum humanarumque rerum cum benevolentia et caritate consensio."
+  english_gloss: "For friendship is nothing other than agreement on all things divine and human, together with goodwill and affection."
+  difficulty: intermediate
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "amicitia"
+        lemma: "amicitia"
+        definition: "friendship; the bonds of mutual goodwill between persons of equal virtue"
+        cultural_significance: >
+          Central Roman social-political concept. For Cicero (following Panaetius), true
+          amicitia — as opposed to utilitarian alliances (societates) — requires virtue in
+          both parties. This is a distinctly Stoic-inflected ethical claim distinguishing
+          Roman philosophical friendship from its everyday social usage.
+      - term: "consensio"
+        lemma: "consensio"
+        definition: "agreement, accord, harmony of shared orientation"
+        cultural_significance: >
+          A technical Stoic term (Greek symphōnia / homologia) applied here to the social
+          bond. The term implies not merely verbal agreement but a shared rational orientation
+          toward the good — making friendship a cosmic rather than merely social phenomenon.
+      - term: "benevolentia"
+        lemma: "benevolentia"
+        definition: "goodwill, the disposition of wishing well to another"
+        cultural_significance: >
+          Roman moral-political virtue distinguishing genuine affection from flattery
+          (adulatio) or calculated self-interest. Paired with caritas, the two terms
+          mark the affective and ethical dimensions of the friendship bond.
+      - term: "caritas"
+        lemma: "caritas"
+        definition: "affection, esteem, cherishing of another person"
+        cultural_significance: >
+          Stronger than simple amor (love), caritas implies high regard and the
+          disposition to protect. Its later Christian appropriation (charity, agape)
+          gives the term a significant reception history that Cicero's usage precedes.
+    morphological_notes:
+      - form: "amicitia"
+        analysis: "nom. sg. f. noun, 1st decl. (amicitia, -ae); subject complement of est"
+      - form: "divinarum"
+        analysis: "gen. pl. f. adj. (divinus, -a, -um); modifies rerum in the phrase omnium divinarum humanarumque rerum"
+      - form: "humanarumque"
+        analysis: "gen. pl. f. adj. (humanus, -a, -um) + enclitic -que (coordinating conjunction 'and'); parallel to divinarum"
+      - form: "consensio"
+        analysis: "nom. sg. f. noun, 3rd decl. io-stem (consensio, -onis); predicate nominative in apposition to amicitia"
+      - form: "benevolentia"
+        analysis: "abl. sg. f. noun, 1st decl. (benevolentia, -ae); ablative of accompaniment with et caritate in the cum-phrase"
+    cultural_impact:
+      summary: >
+        This single sentence is Cicero's definitive philosophical formulation of amicitia,
+        derived with modifications from the Greek Stoic philosopher Zeno via Panaetius of
+        Rhodes. It frames friendship as a cosmic principle spanning both divine and human
+        affairs, grounding the Roman institution of amicitia in universal rational order —
+        a remarkable elevation of a social institution to philosophical principle.
+      themes:
+        - "Roman friendship ethics"
+        - "Stoic philosophy"
+        - "social bonds and virtue"
+        - "Ciceronian rhetoric and definition"
+      connections:
+        - "Aristotle, Nicomachean Ethics Books VIII–IX on philia"
+        - "Stoic concept of oikeiōsis (appropriation/affiliation to others)"
+        - "Panaetius' adaptation of Stoicism for Roman audiences"
+        - "Christian reception of caritas in Augustine and medieval theology"
+    translation_reference: "For friendship is nothing other than accord in all things divine and human, together with goodwill and affection."
+    translation_checklist:
+      - "Renders 'nihil aliud nisi' accurately as a definitional formula ('nothing other than')"
+      - "Preserves the scope of 'omnium divinarum humanarumque rerum' (all things divine and human)"
+      - "Distinguishes 'benevolentia' (goodwill) from 'caritas' (affection/esteem) rather than collapsing them"
+      - "Translator's note addresses the Stoic philosophical register and the term 'consensio'"
+
+- id: lat_002
+  language: Latin
+  script: Latin
+  romanization: null
+  source:
+    author: "Virgil"
+    work: "Aeneid"
+    section: "1.1–4"
+    date_range: "29–19 BCE"
+    genre: "epic poetry"
+  text: |
+    Arma virumque cano, Troiae qui primus ab oris
+    Italiam, fato profugus, Laviniaque venit
+    litora, multum ille et terris iactatus et alto
+    vi superum saevae memorem Iunonis ob iram;
+  english_gloss: "I sing of arms and the man who first came from the shores of Troy, an exile driven by fate, to Italy and the Lavinian shores; he was much tossed on land and sea by the force of the gods above, because of the savage, unforgetting anger of Juno."
+  difficulty: intermediate
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "arma virumque"
+        lemma: "arma (pl.), vir"
+        definition: "arms (weapons, warfare) and the man (the hero)"
+        cultural_significance: >
+          The inverted pairing — arma before virum — reverses Homer's opening word ἄνδρα
+          (man) and establishes a distinctly Roman reordering of priorities: warfare (arma)
+          precedes heroic individuality. The -que conjunction echoes Homeric style while
+          announcing dual themes that structure the entire epic.
+      - term: "fato profugus"
+        lemma: "fatum, profugus"
+        definition: "driven by fate as an exile / refugee"
+        cultural_significance: >
+          Profugus carries both legal (exile from homeland) and emotional (flight, fugitive
+          status) registers. Fato (ablative of means) establishes from the poem's outset
+          that Aeneas' suffering is divinely ordained — the Stoic concept of fatum as
+          inescapable rational order underwrites the whole poem.
+      - term: "memorem Iunonis ob iram"
+        lemma: "memor, Iuno, ira"
+        definition: "because of the unforgetting/remembering anger of Juno"
+        cultural_significance: >
+          Memor applied to divine anger personifies it as persistent and purposeful —
+          a grudge-holding force rather than passing emotion. This framing of Juno's
+          motivation drives the plot of Books I–VII and raises deep questions about
+          theodicy and the role of divine will in human suffering.
+    morphological_notes:
+      - form: "cano"
+        analysis: "1st sg. pres. act. ind. of cano (canere, cecini, cantum); 'I sing'; unlike Homer's imperative ἄειδε ('sing!'), Virgil uses first-person declaration, centering the poet's voice"
+      - form: "profugus"
+        analysis: "nom. sg. m. adj. (profugus, -a, -um); modifies the implied virum/ille; fato is ablative of means/cause"
+      - form: "iactatus"
+        analysis: "nom. sg. m. perf. pass. part. of iacto (iactare); predicate adjective with ille; 'having been tossed' — the perfect participle emphasizes completed, repeated action"
+      - form: "memorem"
+        analysis: "acc. sg. f. adj. (memor, memoris, 3rd decl. two-termination); modifies iram; ob governs iram (accusative of cause)"
+    cultural_impact:
+      summary: >
+        The Aeneid's opening four lines simultaneously echo and revise Homer's Iliad and
+        Odyssey — the inversion of arma before virum positions Roman martial values as
+        the primary frame where Homer centers the hero. The passage inaugurates the poem's
+        central theological and ethical tension: Aeneas' pietas (devotion to destiny and
+        family) pitted against the suffering exacted by divine caprice. Written under
+        Augustus' patronage, these lines also encode the Trojan foundation myth of Rome
+        and the destined rise of the Julio-Claudian dynasty.
+      themes:
+        - "Roman epic tradition and Homeric reception"
+        - "Fate (fatum) and divine will"
+        - "Roman imperial ideology"
+        - "Heroic pietas vs. suffering"
+        - "Trojan foundation myth"
+      connections:
+        - "Homer, Iliad 1.1 (μῆνιν ἄειδε) and Odyssey 1.1 (ἄνδρα μοι ἔννεπε)"
+        - "Ennius, Annales as Latin epic predecessor"
+        - "Stoic concept of fatum as rational cosmic order"
+        - "Augustan ideology of Rome's divinely destined empire"
+        - "Dante's reception of Virgil as guide in the Commedia"
+    translation_reference: "I sing of arms and the man who first came from the shores of Troy, exiled by fate, to Italy and the Lavinian shores — he was much tossed on land and sea by the power of the gods above, because of the savage, unforgetting anger of Juno."
+    translation_checklist:
+      - "Preserves 'arma virumque' as a dual opening (arms AND the man), not collapsing into one noun"
+      - "Renders 'fato profugus' capturing both the fate-driven and exile/refugee dimensions"
+      - "Translates 'memorem iram' with the sense of persistent, unforgetting or purposeful anger"
+      - "Maintains the suspended syntax of lines 1–4 as a single unfolding sentence"
+      - "Translator's note addresses at least one of: the Homeric revision, fatum, or the ambiguity of profugus"

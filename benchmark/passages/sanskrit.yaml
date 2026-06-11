@@ -1,0 +1,194 @@
+# Sanskrit texts are presented in IAST (International Alphabet of Sanskrit Transliteration).
+# Original script is Devanagari. IAST is the standard scholarly romanization.
+
+- id: san_001
+  language: Sanskrit
+  script: "Devanagari (IAST transliteration)"
+  romanization: null
+  source:
+    author: "Vyāsa (trad.)"
+    work: "Bhagavad Gītā"
+    section: "2.47"
+    date_range: "c. 1st–2nd century CE (Mahābhārata)"
+    genre: "philosophical dialogue in epic verse (śloka)"
+  text: "karmaṇy evādhikāras te mā phaleṣu kadācana / mā karmaphalaheturbhūr mā te saṅgo 'stvakarmaṇi"
+  english_gloss: "Your right is to action alone, never to its fruits at any time; do not become the cause of the fruits of action, nor let your attachment be to inaction."
+  difficulty: intermediate
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "karma"
+        lemma: "karman"
+        definition: "action, deed, ritual act — here specifically one's prescribed duty-action"
+        cultural_significance: >
+          karman (n-stem noun from kṛ, 'to do, to make') is perhaps the most philosophically
+          loaded term in Sanskrit. In the Bhagavad Gītā context it means specifically
+          'prescribed action' (one's svadharma or duty). The Gītā's theological innovation
+          is to detach action from its fruits (phala) — one must act from duty, not desire
+          for results. This reformulation of karma separates it from the earlier ritual
+          sense (karman as Vedic sacrificial act) and from the popular rebirth-determining
+          sense.
+      - term: "adhikāra"
+        lemma: "adhikāra"
+        definition: "right, authority, entitlement, qualification — the sphere of one's legitimate concern"
+        cultural_significance: >
+          adhikāra (from adhi + kāra, 'that which is over one's concern') names the limited
+          domain of legitimate agency. Saying 'karmaṇy eva adhikāras te' — 'your adhikāra
+          is only in action' — draws a precise boundary: Arjuna has authority over his
+          actions but not over their consequences. This concept became central to Indian
+          legal and philosophical discourse about rights and obligations (dharma-adhikāra).
+      - term: "phala"
+        lemma: "phala"
+        definition: "fruit, result, consequence — the outcome of action"
+        cultural_significance: >
+          phala (literally 'fruit,' from phal, 'to ripen, to bear fruit') is the standard
+          Sanskrit term for the consequences of action. The instruction mā phaleṣu kadācana
+          ('never in the fruits') is the heart of the Gītā's nishkāmakarma ('desireless
+          action') doctrine: acting without attachment to outcomes. This teaching became
+          the central ethical principle of the Gītā and its most widely cited verse.
+      - term: "saṅga"
+        lemma: "saṅga"
+        definition: "attachment, clinging, emotional bond — specifically the psychological bind that distorts action"
+        cultural_significance: >
+          saṅga (from sañj, 'to cling, to be attached') names the psychological mechanism
+          by which desire for fruit corrupts action. The verse's final clause ('nor let your
+          attachment be to inaction') closes a potential escape: one cannot avoid karmic
+          involvement by simply abstaining from action. Non-action is itself an action with
+          saṅga attached to it.
+    morphological_notes:
+      - form: "karmaṇy evādhikāras te"
+        analysis: "karmaṇi (loc. sg. n. of karman, 3rd decl. n-stem) + eva (emphatic particle 'only, indeed') + adhikāras (nom. sg. m. of adhikāra, a-stem) + te (gen. sg. of 2nd person pronoun, 'your'); sandhi: karmaṇi + eva → karmaṇy eva"
+      - form: "mā phaleṣu kadācana"
+        analysis: "mā (prohibitive particle with injunctive mood, 'do not') + phaleṣu (loc. pl. n. of phala, a-stem neuter, 'in fruits/results') + kadācana (indefinite temporal adverb 'at any time, ever'); the verb is implied (do not [have adhikāra] in the fruits at any time)"
+      - form: "karmaphalaheturbhūr"
+        analysis: "karmaphala (compound: karman + phala, 'fruit of action') + hetur (nom. sg. m. of hetu, u-stem, 'cause, motive') + bhūr (2nd sg. aorist injunctive of bhū, 'to be'); mā...bhūr = 'do not become'; the compound karmaphalahetur = 'the cause of the fruits of action'"
+      - form: "saṅgo 'stvakarmaṇi"
+        analysis: "saṅgas (nom. sg. m. of saṅga, a-stem) + astu (3rd sg. pres. opt. of as, 'to be'; optative used as mild imperative 'let there be') + akarmaṇi (loc. sg. n. of akarman, 'inaction, non-action'; a-stem with privative a-); mā te saṅgo 'stvakarmaṇi = 'let not your attachment be to inaction'; sandhi: saṅgas + astu → saṅgo 'stu → saṅgo 'stv-"
+    cultural_impact:
+      summary: >
+        Bhagavad Gītā 2.47 is arguably the most cited and commented verse in the Sanskrit
+        philosophical tradition. Delivered by Kṛṣṇa to the paralyzed warrior Arjuna on
+        the battlefield of Kurukṣetra, it encapsulates the Gītā's central ethical teaching:
+        nishkāmakarma ('action without desire for fruit'). The verse became a touchstone for
+        Indian ethics, political philosophy, and spiritual practice, and in the modern period
+        was central to Gandhi's political philosophy of non-attached action (karma-yoga as
+        the basis of satyāgraha).
+      themes:
+        - "Karma and dharma in the Bhagavad Gītā"
+        - "Nishkāmakarma (desireless action)"
+        - "Agent, action, and consequence in Indian ethics"
+        - "Yoga as ethical orientation, not just practice"
+        - "Duty (svadharma) over consequence"
+      connections:
+        - "Mahābhārata Book 6 (Bhīṣmaparvan) as the Gītā's epic frame"
+        - "Sāṃkhya philosophy and the guṇa theory underlying Gītā 2–3"
+        - "Śaṃkarācārya's Advaita Vedānta commentary on the Gītā"
+        - "Gandhi's appropriation of nishkāmakarma in 'Anasakti Yoga' (1929)"
+        - "Comparative: Stoic indifference to outcomes (Epictetus, Enchiridion 1)"
+    translation_reference: "Your right is to action alone, never to its fruits at any time. Do not become the agent of the fruits of action, nor let your attachment be to inaction."
+    translation_checklist:
+      - "Renders 'adhikāras' as 'right' or 'authority' rather than generic 'duty'"
+      - "Preserves the emphatic 'eva' (only/alone) in 'karmaṇy eva'"
+      - "Translates 'mā phaleṣu kadācana' with the absoluteness of 'never at any time'"
+      - "Addresses the final clause on akarmaṇi — inaction is not a legitimate escape"
+      - "Translator's note addresses the nishkāmakarma doctrine or the philosophical stakes of adhikāra"
+
+- id: san_002
+  language: Sanskrit
+  script: "Devanagari (IAST transliteration)"
+  romanization: null
+  source:
+    author: "Anonymous (Vedic tradition)"
+    work: "Rig Veda (Ṛgveda)"
+    section: "1.1.1 (Maṇḍala I, Sūkta 1, Ṛk 1)"
+    date_range: "c. 1500–1200 BCE (Vedic composition)"
+    genre: "Vedic hymn (ṛk / sūkta)"
+  text: "agním īḷe purohitaṃ yajñasya devam ṛtvijam / hotāram ratnadhātamam"
+  english_gloss: "I praise Agni, the household priest, the divine minister of the sacrifice, the invoker, the most liberal bestower of treasure."
+  difficulty: advanced
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "agni"
+        lemma: "agni (m.)"
+        definition: "fire; the divine fire, the sacrificial fire — the primary deity of Vedic ritual"
+        cultural_significance: >
+          Agni occupies a unique position in the Vedic pantheon: as the sacrificial fire
+          (literally present in every yajna), he is simultaneously the mediator between
+          human and divine realms, transporting offerings to the gods. The opening of the
+          Ṛgveda with Agni (not Indra, the most hymned deity) signals the ritual primacy
+          of sacrifice. The name agni (cognate with Latin ignis) is one of the oldest
+          Indo-European religious terms.
+      - term: "purohita"
+        lemma: "purohita"
+        definition: "household priest, the one placed in front — the chief priestly officiant"
+        cultural_significance: >
+          purohita (puras 'in front' + hita 'placed') literally means 'placed in front,'
+          i.e., the chief priest stationed before the sacrificial fire. In the political
+          sphere, the purohita was the king's court chaplain, combining religious and
+          advisory functions. The term here applies metaphorically to Agni — the divine
+          fire is the cosmic 'household priest' who mediates between humans and the gods.
+      - term: "hotar"
+        lemma: "hotṛ"
+        definition: "the invoker, the sacrificial priest who calls the gods with recitation"
+        cultural_significance: >
+          One of the four chief priests of the Vedic sacrifice (the others being adhvaryu,
+          udgātṛ, and brahman), the hotṛ recites the ṛks (verses) of the Ṛgveda to invoke
+          the gods. The Ṛgveda is literally the 'hotṛ's collection.' Calling Agni the hotṛ
+          collapses the distinction between the fire, the priest, and the invocation itself —
+          Agni both is the sacrificial medium and performs the invocatory function.
+      - term: "ratnadhātama"
+        lemma: "ratnadhātṛ"
+        definition: "the most liberal bestower of gems/treasure — superlative form of the gift-giver epithet"
+        cultural_significance: >
+          ratna (gem, treasure, precious thing) + dhātṛ (bestower, from dhā, 'to place,
+          to give') in the superlative form -tama ('most'). As the sacrificial fire that
+          transforms offerings and returns divine gifts to the sacrificer, Agni is the
+          supreme conduit of prosperity. The term encapsulates the do ut des ('I give
+          so that you give') logic of Vedic sacrifice.
+    morphological_notes:
+      - form: "agním īḷe"
+        analysis: "agnim (acc. sg. m. of agni, i-stem) + īḷe (1st sg. pres. middle of īḍ/īḷ, 'to praise, to invoke'); middle voice marks the action as benefiting the agent (the sacrificer); acc. object of praise/invocation"
+      - form: "purohitaṃ"
+        analysis: "acc. sg. m. of purohita (past passive participle used as noun/adj.; puras + hita from dhā); in apposition to agnim; sandhi: purohitam + yajñasya → purohitaṃ yajñasya"
+      - form: "ṛtvijam"
+        analysis: "acc. sg. m. of ṛtvij (consonant-stem noun, ṛtu 'season/ritual time' + ij from yaj 'to sacrifice'); 'the one who sacrifices at the proper time'; one of the highest Vedic priestly titles; another appositive to agnim"
+      - form: "ratnadhātamam"
+        analysis: "acc. sg. m. superlative: ratna (treasure) + dhātṛ (bestower, agent noun from dhā) + -tama (superlative suffix); the compound is a bahuvrīhi or tatpuruṣa ('most treasure-bestowing one')"
+    cultural_impact:
+      summary: >
+        The opening verse of the Ṛgveda — the oldest surviving text of an Indo-European
+        language and the foundational scripture of the Hindu tradition — establishes the
+        terms of Vedic religion: fire-sacrifice (yajña), priestly mediation (purohita,
+        hotṛ), and the reciprocal exchange of praise for prosperity (ratnadhātama).
+        By opening with Agni rather than the cosmogonic hymns (Ṛgveda 10.129) or the
+        warrior Indra, the Ṛgveda makes ritual practice — the sacrifice itself — the
+        primary frame of the sacred.
+      themes:
+        - "Vedic sacrifice (yajña) as the foundation of cosmic order"
+        - "Agni as mediator between human and divine"
+        - "Priestly function and the four-priest Vedic system"
+        - "Do ut des logic of sacrificial exchange"
+        - "The Indo-European fire-cult and comparative religion"
+      connections:
+        - "Avestan Yasna (Zoroastrian parallel to Vedic yajña) and fire worship"
+        - "Latin ignis and other Indo-European cognates of agni"
+        - "Brāhmaṇas (Aitareya, Śatapatha) as prose commentaries explaining the ṛks"
+        - "Vedic-to-Upanishadic shift: fire sacrifice internalized as inner fire (prāṇa)"
+        - "Mīmāṃsā philosophical school on the eternality of Vedic language"
+    translation_reference: "I praise Agni, the household priest, the divine officiant of the sacrifice, the invoker, the greatest bestower of treasure."
+    translation_checklist:
+      - "Renders 'purohita' with a sense of the priestly role placed-before/in-front-of the sacrifice"
+      - "Distinguishes 'hotār' (invoker-priest) from the general sense of 'priest'"
+      - "Translates 'ratnadhātamam' as a superlative ('most', 'greatest') gift-giving epithet"
+      - "Translator's note addresses Agni's role as sacrificial mediator or the ritual context of the Ṛgveda"

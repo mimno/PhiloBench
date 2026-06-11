@@ -1,0 +1,200 @@
+- id: non_001
+  language: Old Norse
+  script: Latin
+  romanization: null
+  source:
+    author: "Anonymous"
+    work: "Völuspá (Poetic Edda)"
+    section: "Stanza 1 (Codex Regius)"
+    date_range: "c. 10th century CE (Codex Regius ms. c. 1270)"
+    genre: "eddic poetry (ljóðaháttr/fornyrðislag)"
+  text: |
+    Hlióðs bið ek allar helgar kindir,
+    meiri ok minni mögu Heimdallar;
+    viltu at ek Valföðr vel fram telja
+    forn spjöll fíra, þau er fremst um man.
+  english_gloss: "Silence I ask of all the sacred kindred, greater and lesser children of Heimdall; you wish, Allfather, that I tell well the ancient tales of men as I recall them from the first."
+  difficulty: advanced
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "Valföðr"
+        lemma: "Valföðr"
+        definition: "Allfather — a heiti (poetic name) for Odin; literally 'father of the slain'"
+        cultural_significance: >
+          Valföðr is one of Odin's many heiti (poetic names) listed in the Eddic tradition
+          and catalogued by Snorri Sturluson in the Prose Edda (Gylfaginning). The compound
+          val- (the slain in battle, as in valkyrja) + faðir (father) emphasizes Odin's role
+          as receiver of the battle-dead in Valhöll (hall of the slain). The name signals
+          that the völva is addressing the highest god directly, which gives the entire poem
+          a cosmological and eschatological weight: Odin wants to know the fate of the worlds.
+      - term: "forn spjöll fíra"
+        lemma: "forn, spjöll (n.pl.), fír (m.pl.)"
+        definition: "ancient tales / accounts of men — the accumulated lore of human and cosmic history"
+        cultural_significance: >
+          forn (old, ancient) + spjöll (tales, accounts, news — cognate with English 'spell'
+          in its archaic sense of 'narrative') + fíra (genitive plural of fír, 'men, people').
+          The phrase frames the völva's recitation as the totality of ancient human and cosmic
+          history, not merely a story. spjöll carries a sense of significant, weighty accounts
+          rather than casual narrative, establishing the poem's claim to encyclopedic mythological
+          authority.
+      - term: "helgar kindir"
+        lemma: "heilagr, kind (f.)"
+        definition: "sacred kindred, holy races — the divine and semi-divine beings being invoked"
+        cultural_significance: >
+          helgar (nom. pl. f. of heilagr, 'holy, sacred, inviolable') + kindir (nom. pl. of
+          kind, 'kind, race, offspring'). The phrase addresses not just the gods (Æsir, Vanir)
+          but the full range of sacred beings in Norse cosmology — dwarves, elves, humans.
+          The specification 'meiri ok minni' (greater and lesser) mögu Heimdallar (children of
+          Heimdall) invokes a cosmogonic tradition where Heimdall fathered the three human
+          classes (in Rígsþula), making all humankind his 'children' in some sense.
+      - term: "mögu Heimdallar"
+        lemma: "mögr (m.), Heimdallr"
+        definition: "children/sons of Heimdall — the human and divine audience of the poem"
+        cultural_significance: >
+          mögr (pl. mögu) means 'son, offspring, child.' Heimdall is the watchman of the
+          gods and, in Rígsþula, the father of the three social classes (thrall, farmer,
+          jarl). Addressing the audience as Heimdall's children invokes a cosmological
+          kinship that includes all present. The phrase also carries ominous resonance:
+          Völuspá ends with the death of both Odin and Heimdall at Ragnarök — making
+          this opening invocation a frame for a prophecy about the destruction of the
+          audience's cosmic family.
+    morphological_notes:
+      - form: "Hlióðs bið ek"
+        analysis: "Hlióðs: gen. sg. n. of hljóð (silence, attention, hearing); genitive object of biðja (to ask for, to request); bið: 1st sg. pres. ind. act. of biðja (irregular strong verb class 5); ek: 1st sg. personal pronoun 'I' (the völva speaking)"
+      - form: "meiri ok minni"
+        analysis: "meiri: nom. pl. comparative adj. of mikill (great) — 'greater (ones)'; minni: nom. pl. comparative of lítill (small) — 'lesser (ones)'; in apposition to helgar kindir and mögu Heimdallar; the pairing is a formulaic kenning-like merism meaning 'all'"
+      - form: "viltu"
+        analysis: "contraction of villtu: 2nd sg. pres. ind. of vilja (to want, wish) + enclitic þú (you); the unusual 2nd-person address mid-stanza switches from the gathered audience (allar helgar kindir) to Odin (Valföðr) directly, a dramatic pivot that reveals who actually commissioned the recitation"
+      - form: "forn spjöll fíra"
+        analysis: "forn: nom./acc. pl. n. adj. 'ancient, old'; spjöll: nom./acc. pl. n. noun (strong n-stem? or irregular); here acc. as object of telja; fíra: gen. pl. of fír m. 'man, person' (poetic/archaic, cognate of OE firas)"
+    cultural_impact:
+      summary: >
+        Völuspá (Prophecy of the Völva) is the opening and most important poem of the
+        Poetic Edda, preserved in the Codex Regius (GKS 2365 4°, c. 1270 CE). The opening
+        stanza establishes its unique narrative frame: a völva (prophetess, seeress) addresses
+        the assembled cosmic audience and reveals she is speaking at Odin's request. This
+        frame gives the poem its eschatological authority — it is not myth narrated by a poet
+        but prophecy voiced by a seeress who has witnessed the beginning and will prophesy
+        the end of the worlds (Ragnarök). The poem's influence on modern culture includes
+        Tolkien's mythology (the Ainulindalë echoes the Völuspá's creation narrative) and
+        Wagner's Ring cycle.
+      themes:
+        - "Norse cosmogony and eschatology (Ragnarök)"
+        - "The völva as female prophetic figure"
+        - "Odin's quest for knowledge and its costs"
+        - "The audience as cosmological kindred (mögu Heimdallar)"
+        - "Oral transmission and the authority of ancient memory"
+      connections:
+        - "Snorri Sturluson's Prose Edda (Gylfaginning) as prose retelling and commentary"
+        - "Rígsþula — the tradition of Heimdall as father of humanity"
+        - "J.R.R. Tolkien's Ainulindalë in The Silmarillion as deliberate echo"
+        - "Wagner's Ring cycle (Der Ring des Nibelungen) and Norse mythological reception"
+        - "Scholarly debate: Völuspá as pre-Christian, syncretic, or Christianized text"
+    translation_reference: "Silence I ask of all sacred kindred, the greater and lesser children of Heimdall; you will, Allfather, that I well recount the ancient deeds of men, the earliest that I remember."
+    translation_checklist:
+      - "Renders 'Hlióðs' as silence/attention rather than simply 'hearing'"
+      - "Preserves the shift from plural address (all sacred kindred) to singular (Allfather)"
+      - "Translates 'forn spjöll fíra' with weight — 'ancient lore/tales of humanity' not just 'old stories'"
+      - "Translator's note addresses the identity of the völva, the significance of Valföðr, or the cosmological scope of 'mögu Heimdallar'"
+
+- id: non_002
+  language: Old Norse
+  script: Latin
+  romanization: null
+  source:
+    author: "Anonymous"
+    work: "Hávamál (Poetic Edda)"
+    section: "Stanza 77 (Codex Regius)"
+    date_range: "c. 9th–10th century CE (Codex Regius ms. c. 1270)"
+    genre: "eddic wisdom poetry (gnomic verse / ljóðaháttr)"
+  text: |
+    Deyr fé,
+    deyja frændr,
+    deyr sjálfr it sama;
+    ek veit einn
+    at aldrei deyr:
+    dómr um dauðan hvern.
+  english_gloss: "Cattle die, kinsmen die, one dies oneself likewise; I know one thing that never dies: the reputation/judgment of each dead person."
+  difficulty: intermediate
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "fé"
+        lemma: "fé (n.)"
+        definition: "cattle, livestock, movable wealth, property"
+        cultural_significance: >
+          fé (cognate with Old English feoh, German Vieh, Latin pecū, and ultimately
+          the ancestor of English 'fee') denotes the primary form of movable wealth in
+          the Norse world — cattle — which was also the standard medium of exchange and
+          measure of value. By naming cattle as the first thing that dies, the stanza
+          enacts a rhetorical descent from impersonal wealth through personal bonds
+          (frændr) to the self, before pivoting to what endures. The Germanic etymological
+          connection between 'cattle' and 'wealth/money' (cf. German Geld from Geld < geltan)
+          is relevant context.
+      - term: "dómr"
+        lemma: "dómr (m.)"
+        definition: "judgment, reputation, verdict — what is said and judged about a person after death"
+        cultural_significance: >
+          dómr (cognate with English 'doom' in its original sense of 'judgment, decree')
+          names the Norse concept of posthumous reputation — not merely fame but the
+          community's lasting judgment of whether a person lived well and died honorably.
+          The claim that dómr 'never dies' encapsulates the heroic ethics of the Norse
+          world: the only immortality available to humans is the enduring judgment of
+          their community. This is the pre-Christian Norse substitute for an afterlife —
+          the immortality of good repute.
+      - term: "frændr"
+        lemma: "frændi (m.)"
+        definition: "kinsmen, close male relatives — the kin-group that defines social identity"
+        cultural_significance: >
+          frændr (pl. of frændi) names the patrilineal kin-group (ætt) whose bonds of
+          loyalty, vengeance-obligation, and social identity were central to Norse society.
+          In the sagas, the death of frændr triggers honor-obligations that can last for
+          generations. Placing frændr between fé (impersonal wealth) and sjálfr (the self)
+          locates the social self between property and individual existence — both are lost
+          at death.
+    morphological_notes:
+      - form: "Deyr / deyja / deyr"
+        analysis: "deyr: 3rd sg. pres. ind. act. of deyja (to die; strong verb class 6, Gothic-type); deyja: 3rd pl. pres. ind. act. of deyja (the pl. form with -ja ending); the anaphoric triple repetition — sg./pl./sg. — with the subjects fé, frændr, sjálfr creates the stanza's incantatory rhetorical effect"
+      - form: "sjálfr it sama"
+        analysis: "sjálfr: nom. sg. m. of sjálfr (self, oneself); it sama: the neuter form it (= the definite article/demonstrative) + sama (adj. 'same'), functioning adverbially — 'likewise, in the same way'; the phrase echoes the Latin idem with its demonstrative-adverb construction"
+      - form: "dómr um dauðan hvern"
+        analysis: "dómr: nom. sg. m. subject 'judgment/reputation'; um: preposition governing the following acc. phrase; dauðan: acc. sg. m. of dauðr (dead, adj. used substantively) + hvern: acc. sg. m. of hverr (each, every); together: 'the reputation concerning each dead person'"
+    cultural_impact:
+      summary: >
+        Hávamál ('Sayings of the High One' — Odin) is a collection of gnomic wisdom verses
+        that constitutes the most extensive representation of Norse practical ethics. Stanza 77
+        is among the most anthologized in all of Old Norse literature. Its three-part anaphoric
+        structure (cattle die, kinsmen die, self dies) enacts through form the progressive
+        stripping-away it describes, arriving at the only permanence: dómr. The stanza
+        encodes the heroic ethos of the Norse world — that honorable reputation is the only
+        genuine immortality — and has been widely read as a pre-Christian analog to the
+        concept of afterlife, substituting community memory for divine judgment.
+      themes:
+        - "Norse heroic ethics: reputation as the only immortality"
+        - "Anaphora and rhetorical structure in eddic gnomic verse"
+        - "The social self: fé, frændr, and sjálfr as concentric circles"
+        - "dómr as the Norse substitute for afterlife"
+        - "Hávamál's context within Odin's wisdom literature"
+      connections:
+        - "Beowulf lines 1386–1389: the Old English parallel on lasting fame vs. death"
+        - "Tacitus, Germania ch. 14 — Roman observations on Germanic honor culture"
+        - "Snorri's Prose Edda (Hávamál cited in skaldic tradition)"
+        - "Hrafnkel's Saga and the saga literature's treatment of dómr and honor"
+        - "W.H. Auden's 'The Age of Anxiety' and modern reception of Hávamál"
+    translation_reference: "Cattle die, kinsmen die, one dies oneself likewise; I know one thing that never dies: the judgment upon each person who is dead."
+    translation_checklist:
+      - "Renders the anaphoric triple 'Deyr / deyja / deyr' with parallel structure"
+      - "Translates 'fé' as cattle or wealth with a note on the economic resonance"
+      - "Renders 'dómr' as 'reputation' or 'judgment' rather than the cognate 'doom'"
+      - "Translator's note addresses the heroic ethics of posthumous reputation or the stanza's formal structure"

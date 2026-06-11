@@ -1,0 +1,172 @@
+- id: zhc_001
+  language: Classical Chinese
+  script: Chinese
+  romanization: "Zǐ yuē: 'Xué ér shí xí zhī, bù yì yuè hū? Yǒu péng zì yuǎn fāng lái, bù yì lè hū? Rén bù zhī ér bù yùn, bù yì jūnzǐ hū?'"
+  source:
+    author: "Confucius (trad.)"
+    work: "Analects (Lúnyǔ 論語)"
+    section: "1.1"
+    date_range: "c. 5th–4th century BCE (compiled)"
+    genre: "philosophical dialogues"
+  text: "子曰：「學而時習之，不亦說乎？有朋自遠方來，不亦樂乎？人不知而不慍，不亦君子乎？」"
+  english_gloss: "The Master said: 'To learn and to practice it at due times — is that not also a pleasure? To have friends come from distant places — is that not also joy? To remain untroubled when others do not recognize one — is that not also to be a gentleman?'"
+  difficulty: intermediate
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "學 (xué)"
+        lemma: "學 xué"
+        definition: "learning, study — specifically ethical self-cultivation through engagement with classical texts and ritual practice"
+        cultural_significance: >
+          In the Confucian context, xué is not abstract intellectual inquiry but a
+          disciplined practice of internalizing the moral exemplars (the sages, the
+          canonical texts) through repeated engagement. It stands at the center of
+          Confucian self-cultivation (xiūshēn) and later became the foundation of
+          the imperial examination system.
+      - term: "君子 (jūnzǐ)"
+        lemma: "君子 jūnzǐ"
+        definition: "exemplary person, gentleman — redefined by Confucius as moral excellence achievable through cultivation"
+        cultural_significance: >
+          Originally 'son of a lord' (social nobility by birth), Confucius systematically
+          redefined jūnzǐ as moral rather than hereditary nobility. This conceptual
+          transformation — anyone who cultivates virtue becomes a jūnzǐ — is one of
+          Confucius' most significant intellectual moves and structures the entire Analects.
+      - term: "慍 (yùn)"
+        lemma: "慍 yùn"
+        definition: "resentment, irritation, vexation at not being recognized"
+        cultural_significance: >
+          An uncommon term that appears only once in the Analects, 慍 names the emotion
+          that the cultivated person suppresses when others fail to appreciate them. Its
+          use marks the third question's concern with inner equanimity under public
+          indifference — a touchstone of Confucian self-possession.
+      - term: "朋 (péng)"
+        lemma: "朋 péng"
+        definition: "friend, specifically a fellow student or disciple"
+        cultural_significance: >
+          In classical usage, 朋 often distinguished friends who share the same teacher
+          or study the same texts (as opposed to 友 yǒu, a more general term for friend).
+          The second question's joy at a fellow learner arriving from afar reflects the
+          Confucian model of the scholarly community (xuéqún) as the context of cultivation.
+    morphological_notes:
+      - form: "時 (shí)"
+        analysis: "temporal adverb 'at the proper time, at due times, repeatedly'; modifies the verb 習; zhū Xi's influential commentary glosses this as 'repeatedly at appropriate intervals'"
+      - form: "不亦…乎"
+        analysis: "rhetorical construction: 不亦 (bù yì) + predicate + 乎 (hū); a formulaic Classical Chinese rhetorical question expecting an affirmative answer — 'is it not also...?' This triple repetition gives the passage its rhetorical symmetry."
+      - form: "而 (ér)"
+        analysis: "coordinating/subordinating particle; in 人不知而不慍 it marks a concessive relationship — 'even though' or 'yet' — connecting two clauses in an adversative pattern"
+      - form: "之 (zhī)"
+        analysis: "pronoun/nominalizer; in 學而時習之, 之 is a direct object pronoun referring back to 學 (what has been learned), making the clause 'to practice it (what has been learned) at due times'"
+    cultural_impact:
+      summary: >
+        The opening passage of the Analects functions as a programmatic statement of the
+        Confucian project. Its three rhetorical questions move concentrically: from personal
+        cultivation (learning and practice) to social bonds (receiving friends/fellow
+        students) to inner equanimity under public indifference. This movement maps the
+        three levels of Confucian ethical life — self, community, and the inner cultivation
+        that sustains both regardless of external recognition.
+      themes:
+        - "Confucian self-cultivation"
+        - "Learning and practice as ethical formation"
+        - "Social bonds and scholarly community"
+        - "Equanimity and inner moral life"
+        - "Recognition and the exemplary person"
+      connections:
+        - "Mencius on the joy of ethical cultivation (Mengzi 2A:2)"
+        - "Zhu Xi's Song dynasty commentary (Lunyu jizhu) reinterpreting 'friends' as fellow students"
+        - "Han dynasty institutionalization of Confucian learning in the Imperial Academy (Taixue)"
+        - "Buddhist reception and contrast with the Confucian model of social engagement"
+    translation_reference: "The Master said: 'To learn and at due times to practice what one has learned — is that not also a pleasure? To have friends come from distant quarters — is that not also joy? To remain untroubled when others fail to recognize one — is that not also to be a gentleman?'"
+    translation_checklist:
+      - "Renders 時 with a sense of regularity or due timing, not simply 'often' or 'always'"
+      - "Distinguishes 說 (yuè/pleasure/intellectual delight) from 樂 (lè/joy/social joy)"
+      - "Translates 君子 in a way that acknowledges Confucius' moral redefinition, not just 'nobleman'"
+      - "Preserves the rhetorical triple-question structure with 不亦…乎"
+      - "Translator's note addresses at least one: the redefinition of 君子, the meaning of 朋, or the distinction between the two types of positive affect"
+
+- id: zhc_002
+  language: Classical Chinese
+  script: Chinese
+  romanization: "Guó pò shān hé zài, chéng chūn cǎo mù shēn. Gǎn shí huā jiàn lèi, hèn bié niǎo jīng xīn."
+  source:
+    author: "Du Fu (杜甫)"
+    work: "Spring View (春望)"
+    section: "lines 1–4"
+    date_range: "757 CE"
+    genre: "regulated verse (lüshi 律詩)"
+  text: "國破山河在，城春草木深。感時花濺淚，恨別鳥驚心。"
+  english_gloss: "The kingdom is shattered; mountains and rivers remain. / The city in spring; grass and trees grow deep. / Moved by the times, flowers spatter tears. / Grieving separation, birds alarm the heart."
+  difficulty: intermediate
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "國破 (guó pò)"
+        lemma: "國 guó, 破 pò"
+        definition: "the state/kingdom is broken/fallen; violent, irreversible destruction of political order"
+        cultural_significance: >
+          國 (guó) signifies both the physical capital Chang'an (sacked by An Lushan rebels
+          in 756 CE) and the Tang political order. 破 carries violent, irreversible connotation
+          (to shatter, to breach). The juxtaposition with 山河在 (mountains and rivers remain)
+          creates a famous antithesis: human political order is fragile; the natural world
+          endures. This became one of the most cited couplets in Chinese literary history.
+      - term: "感時 (gǎn shí)"
+        lemma: "感 gǎn, 時 shí"
+        definition: "moved by the times/season — temporal ambiguity between natural spring and historical crisis"
+        cultural_significance: >
+          時 carries a productive ambiguity: it can mean the natural season (spring) just
+          introduced in line 2, or the historical moment (the rebellion, the times). This
+          double reference — natural and historical time converging in the poet's emotion —
+          is a characteristic device of Du Fu's socially engaged poetry (shishi 史詩,
+          poetry as history).
+      - term: "花濺淚 (huā jiàn lèi)"
+        lemma: "花 huā, 濺 jiàn, 淚 lèi"
+        definition: "flowers spatter/cause tears — syntactically ambiguous pathetic fallacy"
+        cultural_significance: >
+          Syntactically, 花濺淚 can be read as 'flowers cause me to shed tears' (flowers
+          as agent evoking emotion) or 'tears splash on the flowers' (the poet's tears
+          fall on blossoms). This deliberate ambiguity implicates nature in human grief,
+          a form of pathetic fallacy that became emblematic of Du Fu's style and widely
+          imitated in later Tang and Song poetry.
+    morphological_notes:
+      - form: "破 (pò)"
+        analysis: "stative verb 'to be broken/destroyed'; 國破 is a topic-comment construction: topic 國 (the kingdom), comment 破 (is broken); no copula verb is present"
+      - form: "深 (shēn)"
+        analysis: "stative adj./verb 'to be deep/thick'; in 草木深, functions as predicate — 'the grass and trees are deep/dense'; the absence of explicit subject makes 城春 the implicit temporal-spatial frame"
+      - form: "感 (gǎn)"
+        analysis: "transitive verb 'to be moved by, to feel'; in 感時, 時 is the object — 'being moved by the times/season'; the subject (the poet) is elided, typical in Classical Chinese verse"
+    cultural_impact:
+      summary: >
+        Written in 757 CE while Du Fu was detained in the rebel-occupied capital Chang'an,
+        春望 (Spring View) sits at the intersection of personal grief and political catastrophe.
+        The opening antithesis — broken state / enduring landscape — captures Du Fu's
+        characteristic mode: the socially engaged poet witnessing historical rupture through
+        the lens of lyric subjectivity. The poem exemplifies the Tang regulated verse (lüshi)
+        at the peak of its development, and its second couplet (lines 3–4) became one of the
+        most anthologized and imitated passages in the Chinese classical canon.
+      themes:
+        - "An Lushan Rebellion and Tang political crisis"
+        - "Nature as witness to human suffering (pathetic fallacy)"
+        - "The socially engaged poet (shishi tradition)"
+        - "Regulated verse (lüshi) formal constraints"
+        - "Patriotism, exile, and family separation"
+      connections:
+        - "An Lushan Rebellion (755–763 CE) as historical context"
+        - "Du Fu's social realism contrasted with Li Bai's romanticism"
+        - "Song dynasty Neo-Confucian valorization of Du Fu as the 'poet-sage' (shisheng)"
+        - "Later reception in Japanese kanshi (Chinese-style poetry) tradition"
+    translation_reference: "The kingdom is shattered; mountains and rivers remain. / Spring comes to the city; grass and trees grow dense. / Moved by the times, flowers draw forth tears. / Grieved by parting, birds alarm the heart."
+    translation_checklist:
+      - "Preserves the antithesis of line 1: human order broken / natural landscape enduring"
+      - "Renders the temporal/seasonal ambiguity of 感時 rather than resolving it to one meaning"
+      - "Addresses the syntactic ambiguity of 花濺淚 (flowers causing tears vs. tears on flowers)"
+      - "Maintains the parallelism of lines 3 and 4 (感時/恨別, 花/鳥, 濺淚/驚心)"
+      - "Translator's note addresses at least one: the pathetic fallacy, the historical context, or the syntactic ambiguity"

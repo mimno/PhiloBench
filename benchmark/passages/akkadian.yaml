@@ -1,0 +1,179 @@
+# Akkadian texts are presented in standard Assyriological transliteration.
+# The script field notes the original cuneiform script; the text field contains
+# the romanized transliteration used in scholarly publication.
+
+- id: akk_001
+  language: Akkadian
+  script: "Cuneiform (transliteration)"
+  romanization: null
+  source:
+    author: "Hammurabi (attrib.)"
+    work: "Code of Hammurabi (Codex Hammurabi)"
+    section: "Prologue, col. i, lines 1–26"
+    date_range: "c. 1755–1750 BCE"
+    genre: "royal inscription / legal prologue"
+  text: |
+    inūma Anum šīrum šar Anunnim
+    Enlil bēl šamê u erṣetim
+    šīmāt mātim ina qāt šarrim lišānim
+    ana Marduk mārim rēštîm ša Ea
+    ellilūtam kalama iškunu
+    ina Nippur šumam šīram iddinnūšum
+  english_gloss: "When Anum the sublime, king of the Anunna-gods, and Enlil, lord of heaven and earth, who determines the destinies of the land, assigned to Marduk, the firstborn son of Ea, the Enlil-ship over all mankind, (and) gave him an exalted name in Nippur..."
+  difficulty: advanced
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "šīmāt"
+        lemma: "šīmtu"
+        definition: "destiny, fate — the divine decree that assigns roles and fates to gods and humans"
+        cultural_significance: >
+          šīmtu (from šiāmu, 'to decree') is a fundamental concept in Mesopotamian theology.
+          The šīmāt mātim ('destinies of the land') are the divinely established cosmic order,
+          held originally by Anum and Enlil. Assigning these destinies to Marduk signals his
+          elevation to head of the pantheon and legitimizes Hammurabi's rule under Marduk's
+          special patronage. The concept is closely related to the Sumerian concept of ME
+          (divine powers/decrees).
+      - term: "ellilūtam"
+        lemma: "ellilūtu"
+        definition: "Enlil-ship, supreme divine lordship over all existence"
+        cultural_significance: >
+          ellilūtu is the abstract noun derived from the divine name Enlil (the storm god,
+          traditionally lord of the divine assembly). Here it names the quality of supreme
+          authority being transferred to Marduk — a theological-political statement reflecting
+          Babylon's rise to prominence and Marduk's displacement of Enlil as head of the
+          Babylonian pantheon. This transfer is the theological justification for Hammurabi's
+          legal code.
+      - term: "šīrum"
+        lemma: "šīru"
+        definition: "exalted, sublime, high — a royal and divine epithet"
+        cultural_significance: >
+          Used as an honorific for both gods (Anum šīrum, 'Anum the exalted') and kings.
+          Its presence in the prologue immediately signals the elevated, hymnic register
+          of royal inscription rhetoric, distinguishing the prologue from the more
+          formulaic legal paragraphs that follow.
+    morphological_notes:
+      - form: "inūma"
+        analysis: "subordinating conjunction 'when'; introduces a long protasis clause spanning the entire prologue before the apodosis names Hammurabi as king; characteristic of Akkadian temporal-causal syntax"
+      - form: "iškunu"
+        analysis: "3rd pl. pret. act. of šakānu (G-stem, šakānu, 'to place, assign, establish'); subject: Anum and Enlil (compound subject with plural agreement); object: ellilūtam"
+      - form: "mārim rēštîm"
+        analysis: "gen. phrase: mārim (gen. sg. m. of māru, 'son') + rēštîm (gen. sg. m. of rēštû, 'first, foremost'); modifying Marduk — 'the foremost/firstborn son'"
+    cultural_impact:
+      summary: >
+        The prologue to the Code of Hammurabi is among the most important literary documents
+        of ancient Mesopotamia, combining a cosmogonic account of divine authority with royal
+        self-presentation. By anchoring Hammurabi's rule in the transfer of cosmic sovereignty
+        from Anum and Enlil to Marduk, and positioning Hammurabi as Marduk's chosen shepherd,
+        the prologue makes the law code an expression of divine will rather than royal decree.
+        This theological framing of law is paralleled in other ancient Near Eastern law codes
+        and invites comparison with the Hebrew Bible's framing of Mosaic law.
+      themes:
+        - "Mesopotamian theology and the divine pantheon"
+        - "Royal ideology and divine appointment"
+        - "Law as cosmic order (šīmtu)"
+        - "Marduk's elevation in the Babylonian pantheon"
+        - "Hymnic register in royal inscription"
+      connections:
+        - "Enuma Elish (Babylonian creation epic) — parallel account of Marduk's elevation"
+        - "Hebrew Bible, Deuteronomy — comparative framing of law as divine command"
+        - "Sumerian King List — related tradition of divinely legitimized kingship"
+        - "Ur-Nammu Law Code as antecedent Sumerian legal tradition"
+    translation_reference: "When Anum the exalted, king of the Anunna-gods, and Enlil, lord of heaven and earth, who decrees the destinies of the land, assigned to Marduk, the firstborn son of Ea, the lordship over all humanity, and gave him an exalted name in Nippur..."
+    translation_checklist:
+      - "Renders šīmāt as 'destinies' or 'fates' with a sense of divinely decreed cosmic order"
+      - "Translates ellilūtam as a quality of supreme lordship, not just 'the power of Enlil'"
+      - "Preserves the subordinate clause structure (inūma...): prologue is not yet complete"
+      - "Translator's note addresses the theological stakes of the Marduk elevation"
+
+- id: akk_002
+  language: Akkadian
+  script: "Cuneiform (transliteration)"
+  romanization: null
+  source:
+    author: "Anonymous"
+    work: "Epic of Gilgamesh (Standard Babylonian version)"
+    section: "Tablet I, lines 1–4"
+    date_range: "c. 7th century BCE (Standard Babylonian recension)"
+    genre: "epic literature"
+  text: |
+    ša nagba īmuru išdi māti
+    ša kullata īde u ḫasīsa
+    Gilgāmeš ša nagba īmuru
+    išdi māti
+  english_gloss: "He who saw the deep, the foundation of the land, / who knew everything and was wise — / Gilgamesh, who saw the deep, / the foundation of the land..."
+  difficulty: advanced
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "nagba"
+        lemma: "nagbu"
+        definition: "the deep, the totality — both the subterranean waters and the sum of all things"
+        cultural_significance: >
+          nagbu carries a deliberate double meaning: (1) the cosmic underground waters
+          (the Apsu, source of wisdom and life), and (2) 'the totality, everything'
+          (from nagābu, 'to be complete'). Gilgamesh 'seeing the deep' thus means both
+          descending to the cosmic foundations of the world and achieving comprehensive
+          wisdom. This ambiguity introduces the poem's central theme: the quest for
+          knowledge that surpasses ordinary human limits.
+      - term: "išdi māti"
+        lemma: "išdu, mātu"
+        definition: "foundations of the land — the cosmic underpinnings of the earth"
+        cultural_significance: >
+          išdu (foundation, base) + mātu (land, earth, country). The phrase refers to
+          the cosmic architecture of the earth — its subterranean foundations accessible
+          only to those who descend to the underworld or possess extraordinary wisdom.
+          Positioning Gilgamesh as someone who has seen these foundations establishes
+          his superhuman status at the poem's outset.
+      - term: "ḫasīsa"
+        lemma: "ḫasīsu"
+        definition: "wise, perceptive, learned — attentive intelligence"
+        cultural_significance: >
+          From ḫasāsu ('to be attentive, to understand'), ḫasīsu names a form of wisdom
+          grounded in attention and perception rather than merely accumulated knowledge.
+          Paired with kullata īde ('knew everything'), it distinguishes comprehensive
+          knowledge from penetrating insight — a distinction that frames Gilgamesh as
+          possessing both.
+    morphological_notes:
+      - form: "ša"
+        analysis: "relative particle / determinative pronoun 'who, which, that'; introduces the relative clause modifying the implied subject (Gilgamesh); ša appears three times, creating an anaphoric incantatory opening"
+      - form: "īmuru"
+        analysis: "3rd sg. m. pret. of amāru (G-stem, 'to see, behold, experience'); preterite expresses completed past action; subject: the protagonist (Gilgamesh)"
+      - form: "īde"
+        analysis: "3rd sg. m. pret. of edû (G-stem, 'to know, be acquainted with'); preterite; the stative idu would express a state, while the preterite suggests acquired knowledge"
+    cultural_impact:
+      summary: >
+        The Standard Babylonian Epic of Gilgamesh opens with a self-referential declaration
+        that the text itself is Gilgamesh's own testimony, inscribed on a lapis lazuli tablet
+        by the hero upon his return from the failed quest for immortality. These opening lines
+        frame the entire epic as a wisdom text — a record of what it means to see the limits
+        of human existence and return with knowledge. The poem's influence extends across
+        ancient Near Eastern literature and has been compared to the Homeric epics and the
+        Hebrew wisdom tradition (Qohelet/Ecclesiastes).
+      themes:
+        - "Wisdom and the limits of human knowledge"
+        - "Heroic kingship and cosmic exploration"
+        - "The Mesopotamian concept of the deep (nagbu / Apsu)"
+        - "Self-referential framing of epic narrative"
+        - "Quest for immortality"
+      connections:
+        - "Old Babylonian Gilgamesh fragments as precursor versions"
+        - "Tablet XI — the Flood narrative parallel to Genesis 6–9"
+        - "Homer, Odyssey — hero returning from the limits of the world with wisdom"
+        - "Qohelet / Ecclesiastes — wisdom literature confronting mortality"
+    translation_reference: "He who saw the deep, the foundation of the land, who knew everything and was discerning — Gilgamesh, who saw the deep, the foundation of the land..."
+    translation_checklist:
+      - "Renders 'nagba' capturing both the 'cosmic deep/waters' and 'totality' dimensions"
+      - "Translates 'išdi māti' as cosmic foundations, not merely 'the country's base'"
+      - "Preserves the anaphoric triple repetition of the opening lines"
+      - "Translator's note addresses the self-referential framing or the double meaning of nagbu"

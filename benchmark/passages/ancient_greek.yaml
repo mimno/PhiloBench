@@ -1,0 +1,181 @@
+- id: grk_001
+  language: Ancient Greek
+  script: Greek
+  romanization: "mēnin aeide thea, Pēlēiadeō Achilēos / oulomenēn, hē myri' Achaiois alge' ethēke, / pollas d' iphthimous psychas Aidi proiapsen / hērōōn, autous de helōria teuke kynessin / oiōnoisí te pasi; Dios d' eteleieto boulē."
+  source:
+    author: "Homer"
+    work: "Iliad"
+    section: "1.1–5"
+    date_range: "c. 8th century BCE"
+    genre: "epic poetry (hexameter)"
+  text: "μῆνιν ἄειδε θεά, Πηληϊάδεω Ἀχιλῆος / οὐλομένην, ἣ μυρί' Ἀχαιοῖς ἄλγε' ἔθηκε, / πολλὰς δ' ἰφθίμους ψυχὰς Ἄϊδι προΐαψεν / ἡρώων, αὐτοὺς δὲ ἑλώρια τεῦχε κύνεσσιν / οἰωνοῖσί τε πᾶσι· Διὸς δ' ἐτελείετο βουλή·"
+  english_gloss: "Sing, goddess, the anger of Achilles son of Peleus, the destructive anger which brought countless griefs upon the Achaeans, and drove many mighty souls of heroes to Hades, and made them themselves prey for dogs and all birds; and the will of Zeus was accomplished."
+  difficulty: intermediate
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "μῆνιν (mēnin)"
+        lemma: "μῆνις mēnis"
+        definition: "wrath, rage, anger — specifically a deep, lasting divine or heroic anger"
+        cultural_significance: >
+          μῆνις is the first word of the Iliad and functions as the poem's title and
+          subject. Distinguished from other Greek anger words (ὀργή, χόλος, θυμός),
+          μῆνις denotes a long-lasting, resentment-based anger that has cosmic consequences.
+          Its placement as the first word of the poem — before the hero's name — signals
+          that the poem is about an emotion, not simply a person, a revolutionary choice
+          that structures the entire narrative.
+      - term: "οὐλομένην (oulomenēn)"
+        lemma: "οὐλόμενος oulomenos"
+        definition: "destructive, accursed, ruinous — a loaded participial epithet"
+        cultural_significance: >
+          A participle from ὄλλυμι (to destroy, to ruin), οὐλομένην functions as an
+          epithet modifying μῆνιν. It immediately establishes the anger as cosmically
+          destructive. Ancient commentators debated whether it expresses the anger's
+          character (inherently ruinous) or its effect (having caused ruin), a distinction
+          that bears on moral responsibility in the poem.
+      - term: "ψυχάς (psychas)"
+        lemma: "ψυχή psychē"
+        definition: "souls, lives, shades — the animating principle of life that departs at death"
+        cultural_significance: >
+          The Homeric ψυχή is the shade or image of the person that descends to Hades
+          at death, leaving behind the body. It does not carry the full moral and
+          philosophical weight it acquires in Plato; here it is closer to 'life' or
+          'ghost.' The phrasing 'sent many psychai to Hades' while the bodies become
+          carrion reflects a distinctly Homeric materialist understanding of death.
+      - term: "βουλή (boulē)"
+        lemma: "βουλή boulē"
+        definition: "will, plan, counsel — here the plan of Zeus"
+        cultural_significance: >
+          The phrase Διὸς βουλή (the will/plan of Zeus) frames the entire poem:
+          all the suffering of the Achaeans and Trojans is part of a divine plan.
+          The term recalls the Homeric tradition of divine causation and raises the
+          theological problem that runs through the Iliad: does Zeus's will determine
+          events, or do human choices matter?
+    morphological_notes:
+      - form: "μῆνιν"
+        analysis: "acc. sg. f. of μῆνις (3rd decl. -ις noun); direct object of ἄειδε; the accusative as the opening word is a direct object before the imperative verb, a striking syntactic choice"
+      - form: "ἄειδε"
+        analysis: "2nd sg. pres. act. impv. of ἀείδω (to sing); the imperative addresses the Muse; Ionic/Epic form alongside ᾄδω in Attic"
+      - form: "οὐλομένην"
+        analysis: "acc. sg. f. pres. mid./pass. ptc. of ὄλλυμι (to destroy); modifies μῆνιν; the participial form avoids making a separate predication about the anger"
+      - form: "ψυχάς"
+        analysis: "acc. pl. f. of ψυχή (1st decl.); direct object of προΐαψεν; the plural emphasizes the mass destruction"
+      - form: "ἐτελείετο"
+        analysis: "3rd sg. impf. mid.-pass. of τελέω (to accomplish, complete); imperfect marks ongoing fulfillment of Zeus's plan; the medio-passive voice suggests the plan 'fulfilled itself' or 'was being accomplished'"
+    cultural_impact:
+      summary: >
+        The opening five lines of the Iliad establish the foundational terms of the Western
+        epic tradition and of Greek literary aesthetics. The decision to open with the
+        abstract noun μῆνις — rather than the hero Achilles — makes the emotion itself
+        the subject of the poem, a formally radical choice imitated (and inverted) by
+        Virgil's Aeneid. The closing line — 'and the will of Zeus was accomplished' —
+        creates a theological frame that makes all human suffering meaningful within a
+        divine plan, a tension between divine determination and human agency that
+        structures the entire Iliad.
+      themes:
+        - "Epic invocation and in medias res opening"
+        - "Divine will vs. human agency"
+        - "Heroic anger and its consequences"
+        - "Homeric theology and the role of Zeus"
+        - "The relationship between body and soul (psychē) at death"
+      connections:
+        - "Virgil, Aeneid 1.1 — deliberate revision of μῆνιν ἄειδε to arma virumque cano"
+        - "Plato's critique of Homer in Republic Books II–III and X"
+        - "The concept of μῆνις in divine anger (Demeter, Poseidon) throughout the Homeric corpus"
+        - "Neoplatonist allegorical readings of the Iliad (Proclus, Porphyry)"
+    translation_reference: "Sing, goddess, the anger of Achilles son of Peleus, the destructive anger that brought countless griefs upon the Achaeans and hurled many mighty souls of heroes to Hades, and made them prey for dogs and all the birds — and the will of Zeus was fulfilled."
+    translation_checklist:
+      - "Renders μῆνιν as the first or prominently foregrounded word"
+      - "Captures the lasting, cosmic quality of μῆνις rather than translating it flatly as 'anger'"
+      - "Translates οὐλομένην with a sense of active destructiveness or ruination"
+      - "Renders ψυχάς as 'souls' or 'shades' with Homeric specificity, not just 'lives'"
+      - "Translator's note addresses the opening word choice or the theological frame of Διὸς βουλή"
+
+- id: grk_002
+  language: Ancient Greek
+  script: Greek
+  romanization: "tou de logou toude eontos aei axunetoi ginontai anthrōpoi kai prosthen ē akousai kai akousantes to prōton."
+  source:
+    author: "Heraclitus of Ephesus"
+    work: "Fragments (DK B1)"
+    section: "DK 22 B1 (preserved in Sextus Empiricus, Adversus Mathematicos 7.132)"
+    date_range: "c. 500 BCE"
+    genre: "philosophical prose (pre-Socratic)"
+  text: "τοῦ δὲ λόγου τοῦδε ἐόντος ἀεὶ ἀξύνετοι γίνονται ἄνθρωποι καὶ πρόσθεν ἢ ἀκοῦσαι καὶ ἀκούσαντες τὸ πρῶτον."
+  english_gloss: "Although this logos holds always, humans prove unable to understand it, both before they have heard it and when they have heard it for the first time."
+  difficulty: advanced
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "λόγου (logou)"
+        lemma: "λόγος logos"
+        definition: "the logos — account, word, reason, cosmic rational principle; the central and most contested term in the fragment"
+        cultural_significance: >
+          λόγος in Heraclitus carries a uniquely dense semantic field: it is simultaneously
+          the philosopher's own account (the text the reader holds), the underlying rational
+          structure of reality, and the capacity for human reasoning. Its semantic ambiguity
+          is structural — Heraclitus appears to exploit the multiple senses deliberately.
+          The concept was later adopted by the Stoics (logos as cosmic reason/fire) and
+          the Gospel of John (ἐν ἀρχῇ ἦν ὁ λόγος), giving this fragment one of the
+          most influential reception histories in Western intellectual history.
+      - term: "ἀξύνετοι (axunetoi)"
+        lemma: "ἀξύνετος axunetos"
+        definition: "without understanding, unable to comprehend — a privative compound"
+        cultural_significance: >
+          Formed from the privative prefix ἀ- + ξυνετός (intelligent, from ξυνίημι, to
+          understand). The word is characteristic of Ionic Greek (ξυν- rather than Attic
+          συν-). The charge that humans are comprehension-deficient even in the face of
+          the logos they live by is the philosophical provocation of the fragment: the
+          logos is always there (ἐόντος ἀεί), yet humans persistently fail to grasp it.
+      - term: "ἐόντος (eontos)"
+        lemma: "εἶναι einai (εἰμί)"
+        definition: "being, existing — Ionic genitive absolute of the participle of εἶναι"
+        cultural_significance: >
+          ἐόντος is the Ionic/poetic form of ὄντος, the genitive participle of εἶναι.
+          Its use in τοῦ λόγου τοῦδε ἐόντος ἀεί creates a genitive absolute expressing
+          concession: 'although the logos always holds/exists.' The use of εἶναι for
+          the logos's mode of existence anticipates the Stoic and later philosophical
+          treatment of logos as a real, eternal principle rather than merely a proposition.
+    morphological_notes:
+      - form: "τοῦ λόγου τοῦδε ἐόντος ἀεί"
+        analysis: "genitive absolute: τοῦ λόγου (gen. sg. m. of λόγος, 2nd decl.) + τοῦδε (gen. sg. m. demonstrative pronoun, 'this') + ἐόντος (gen. sg. m. pres. ptc. of εἶναι, Ionic form) + ἀεί (temporal adverb, 'always'); the entire phrase is an absolute construction expressing concession or attendant circumstance"
+      - form: "ἀξύνετοι γίνονται"
+        analysis: "ἀξύνετοι: nom. pl. m. adj. (ἀξύνετος, 2nd decl.), predicate adjective; γίνονται: 3rd pl. pres. mid. of γίγνομαι (to become, to be); together: 'they prove to be / they turn out to be incomprehending'"
+      - form: "ἀκοῦσαι ... ἀκούσαντες"
+        analysis: "ἀκοῦσαι: aor. act. inf. of ἀκούω (to hear), governing the temporal clause πρόσθεν ἤ ('before'); ἀκούσαντες: aor. act. ptc. nom. pl. m. of ἀκούω, used with an understood temporal sense ('having heard'); the pair creates a paradox: incomprehension both before and after hearing"
+    cultural_impact:
+      summary: >
+        Heraclitus Fragment B1 is the programmatic opening of what ancient sources describe
+        as Heraclitus' book (the first Greek philosophical prose work). Its central paradox —
+        that humans are incomprehending of a logos that governs everything they experience —
+        establishes the epistemological problem at the heart of Greek philosophy: the gap
+        between what is real and what humans perceive or understand. The fragment's
+        λόγος became the most productive single concept in ancient philosophy, absorbed
+        into Stoic cosmology, Neoplatonic metaphysics, and the Gospel of John's prologue.
+      themes:
+        - "The logos as cosmic rational principle"
+        - "Human ignorance despite universal access to truth"
+        - "Pre-Socratic philosophy and the origins of metaphysics"
+        - "Language and reality: does the logos speak itself?"
+        - "The relationship between the philosopher's account and the cosmic order"
+      connections:
+        - "Stoic logos spermatikos (seminal reason) and Marcus Aurelius' Meditations"
+        - "Gospel of John 1.1 'ἐν ἀρχῇ ἦν ὁ λόγος' — direct adoption and transformation"
+        - "Plato's Cratylus on the relationship between names (logos) and reality"
+        - "Heidegger's extended meditations on Heraclitean logos in 'Introduction to Metaphysics'"
+    translation_reference: "Although this logos holds always, humans prove unable to understand it, both before they have heard it and when they have heard it for the first time."
+    translation_checklist:
+      - "Renders 'logos' without collapsing it to a single English word (or explicitly addresses the choice)"
+      - "Captures the paradoxical 'always' (ἀεί) — the logos holds eternally yet is universally missed"
+      - "Preserves the temporal paradox: incomprehension both before AND after hearing"
+      - "Translator's note addresses the semantic range of logos or the philosophical stakes of ἀξύνετοι"

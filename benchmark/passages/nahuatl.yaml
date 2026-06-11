@@ -1,0 +1,193 @@
+- id: nah_001
+  language: Nahuatl
+  script: Latin
+  romanization: null
+  source:
+    author: "Anonymous (trad. court poets)"
+    work: "Cantares Mexicanos"
+    section: "Flower-song tradition (in xochitl in cuicatl)"
+    date_range: "pre-1521 (compiled c. 1550–1600 CE)"
+    genre: "lyric poetry / ritual song"
+  text: |
+    In xochitl, in cuicatl:
+    zan nelli, zan nelli nemi in tlaltipac.
+    Ayac nen quihtoa in tlaltipac,
+    ayac nen momachtia.
+  english_gloss: "Flower [and] song: / truly, only truly we live upon the earth. / No one speaks in vain upon the earth, / no one learns in vain."
+  difficulty: advanced
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "in xochitl, in cuicatl"
+        lemma: "xochitl, cuicatl"
+        definition: "flower [and] song — a metaphorical couplet (difrasismo) for poetry, truth, and sacred expression"
+        cultural_significance: >
+          The pairing of xochitl (flower) and cuicatl (song/poem) is a canonical difrasismo —
+          the Classical Nahuatl rhetorical device in which two linked nouns together express
+          a third, higher concept. Here the couplet denotes poetry as a sacred act, the highest
+          form of human expression and the means of accessing truth. In Aztec intellectual
+          culture, 'flower and song' was understood as the only genuine truth available to
+          humans on earth — a philosophical claim about the epistemological status of poetry.
+      - term: "tlaltipac"
+        lemma: "tlaltipac"
+        definition: "upon the earth, on the earth's surface — the plane of mortal human existence"
+        cultural_significance: >
+          Literally 'on top of the earth' (tlalli 'earth' + tipac 'on top of'), tlaltipac
+          is the standard Classical Nahuatl locative for mortal existence as opposed to
+          the divine realm or the underworld (Mictlan). Its repeated use in this passage
+          emphasizes the fleeting, contingent character of human life — a prominent theme
+          in Nahuatl philosophical poetry.
+      - term: "zan nelli"
+        lemma: "zan nelli"
+        definition: "only truly, merely truly — limiting particle + truth adverb"
+        cultural_significance: >
+          The combination of zan ('only, merely, just') with nelli ('truly, in truth') creates
+          a philosophically weighted phrase: 'it is only through truth' or 'truly and only.'
+          Its doubling (zan nelli, zan nelli) intensifies the claim, suggesting that poetry/
+          flower-and-song is the sole genuine truth available to those living on earth.
+      - term: "nen"
+        lemma: "nen"
+        definition: "in vain, fruitlessly, without purpose"
+        cultural_significance: >
+          nen (from nemoa, 'to live without purpose') negates the actions that follow —
+          speaking and learning. The claim that no one speaks or learns in vain upon the
+          earth is a counter-assertion to the theme of the fleeting nature of mortal life:
+          even within temporal existence, human expression (especially poetry) has genuine,
+          non-futile value.
+    morphological_notes:
+      - form: "nemi"
+        analysis: "3rd sg. pres. of nemi ('to live, to go about, to dwell'); intransitive; subject is the implicit 'we' (tini-) expressed by context rather than explicit prefix here — in the 1st pl. reading, the form would be tinemih; nemi functions here as an existential 'we exist/live'"
+      - form: "quihtoa"
+        analysis: "3rd sg. pres. of ihtoa ('to say, to speak'); the 3rd sg. subject prefix (qui-) with the zero object prefix means the subject is generic/impersonal; ayac ('no one') is the negating subject"
+      - form: "momachtia"
+        analysis: "3rd sg. pres. reflexive/middle of machtia ('to teach, to instruct'); with reflexive mo- prefix, means 'one learns, one is educated'; ayac momachtia = 'no one learns (in vain)'"
+    cultural_impact:
+      summary: >
+        The 'in xochitl in cuicatl' (flower and song) tradition represents the highest
+        stratum of pre-Columbian Nahuatl intellectual culture — the philosophy of poetry
+        as truth. This passage encapsulates the Nahuatl poets' response to the philosophical
+        problem of transience: if mortal life (tlaltipac) is fleeting and impermanent, then
+        poetry, as the vehicle of sacred truth, is the only genuine form of knowledge
+        available to humans. This tradition is most closely associated with the poet-king
+        Nezahualcoyotl of Texcoco (1402–1472), though attribution is complex.
+      themes:
+        - "Poetry as sacred truth and philosophical inquiry"
+        - "Transience of mortal existence (tlaltipac)"
+        - "Difrasismo as rhetorical and philosophical device"
+        - "Nahuatl aesthetics and the value of expression"
+        - "Pre-Columbian intellectual culture of the Triple Alliance"
+      connections:
+        - "Attributed poems of Nezahualcoyotl of Texcoco (1402–1472)"
+        - "Huehuetlahtolli (ancient word/rhetoric) tradition in the Florentine Codex Book VI"
+        - "Miguel León-Portilla's reconstruction of Nahuatl philosophy in 'La filosofía náhuatl' (1956)"
+        - "Parallel traditions of poetry-as-truth in Vedic (Rig Veda) and Chinese (Shi Jing) cultures"
+    translation_reference: "Flower and song — truly, only truly do we live upon the earth. / No one speaks in vain upon the earth; / no one learns in vain."
+    translation_checklist:
+      - "Renders 'in xochitl in cuicatl' as a couplet, not reducing it to a single noun"
+      - "Preserves 'zan nelli' with the double limiting force ('only truly' or 'truly and only')"
+      - "Conveys 'tlaltipac' as mortal earthly existence, not simply 'on earth' without weight"
+      - "Translator's note addresses the difrasismo device or the philosophical claim about poetry as truth"
+
+- id: nah_002
+  language: Nahuatl
+  script: Latin
+  romanization: null
+  source:
+    author: "Bernardino de Sahagún (compiler); Nahuatl informants"
+    work: "Florentine Codex (Historia General de las Cosas de Nueva España)"
+    section: "Book VI (Rhetorical and Moral Philosophy), Chapter 17"
+    date_range: "c. 1545–1578 CE (compilation); reflects pre-Columbian oral tradition"
+    genre: "huehuetlahtolli (oratory of the elders)"
+  text: |
+    Notlazohpiltzine, ca timacehualtzintli,
+    ca timacehualli in tloque in nahuaque.
+    Ma ximomachtia, ma xitlatolmati,
+    ca in monenemi in tlaltipac,
+    ca amo timotolinia.
+  english_gloss: "My precious child, you are a deserving person (commoner), / you are deserving of the one who is near and nigh (the lord of everywhere). / Be educated, be learned in speech, / for in your life upon the earth, / you are not poor [in worth]."
+  difficulty: specialist
+  task_types:
+    - key_term_identification
+    - contextual_definition
+    - morphological_analysis
+    - cultural_impact
+    - translation
+  reference_annotations:
+    key_terms:
+      - term: "macehualtzintli / macehuallli"
+        lemma: "macehualli"
+        definition: "commoner, deserving person — one who has earned life through merit and penitential service"
+        cultural_significance: >
+          macehualli (pl. macehualtin) is commonly glossed as 'commoner' in contrast to
+          the nobility (pipiltin), but its etymology — from macehua ('to merit, to deserve
+          through penitential effort') — reveals a deeper meaning: one who has 'earned'
+          their existence through proper ritual and moral conduct. The reverential diminutive
+          -tzintli (macehualtzintli) here applies this concept to a child being addressed
+          with affectionate gravity in a pedagogical context.
+      - term: "tloque nahuaque"
+        lemma: "tloque nahuaque"
+        definition: "the one who is near and nigh — a kenning for the supreme deity, present everywhere"
+        cultural_significance: >
+          One of the most important divine epithets in Classical Nahuatl, tloque nahuaque
+          ('the one who is nearby, the one who is close at hand') names a supreme, omnipresent
+          divine force that transcends any single deity. Scholars including Ángel Garibay and
+          Miguel León-Portilla have argued that tloque nahuaque represents a Nahuatl concept
+          of monotheistic or monist divinity underlying the polytheistic surface. The term
+          recurs throughout philosophical poetry and Huehuetlahtolli.
+      - term: "huehuetlahtolli"
+        lemma: "huehuetlahtolli"
+        definition: "ancient word, words of the elders — a genre of formal oratory transmitting ethical wisdom"
+        cultural_significance: >
+          huehuetlahtolli (huehue = 'old, elder'; tlahtolli = 'word, speech') designates
+          the corpus of formal speeches delivered at life-stage transitions: birth,
+          adulthood, marriage, death. Recorded primarily in Florentine Codex Book VI,
+          they represent the most elaborate and philosophical genre of Classical Nahuatl
+          prose and were central to Aztec elite education in the calmecac (priestly school).
+      - term: "xitlatolmati"
+        lemma: "tlatoa + mati"
+        definition: "be learned in speech, be wise in words — imperative compound"
+        cultural_significance: >
+          The compound xihtlatolmati joins the imperative xi- prefix with tlahtolli
+          ('speech, word') and mati ('to know, to be wise about'). The instruction
+          to 'be wise in speech' reflects the Nahuatl ideal of in ixtli in yollotl
+          ('the face and the heart') — integrated intellectual and emotional formation
+          as the goal of education. Speech-wisdom (tlatol-mati) was both a civic virtue
+          and a spiritual attainment.
+    morphological_notes:
+      - form: "notlazohpiltzine"
+        analysis: "vocative form: no- (1st sg. possessive 'my') + tlazoh (precious, beloved) + pil (child, young person) + -tzin (honorific/reverential diminutive) + -e (vocative suffix); 'my precious/beloved child'"
+      - form: "timacehualtzintli"
+        analysis: "ti- (2nd sg. subject prefix 'you') + macehualli (commoner/deserving person) + -tzintli (reverential diminutive); the -tzintli suffix elevates rather than diminishes, marking respectful address"
+      - form: "ximomachtia"
+        analysis: "xi- (2nd sg. imperative prefix) + mo- (reflexive object prefix) + machtia (to teach/instruct); reflexive makes it 'teach yourself, be educated'; imperative mood for direct instruction in the pedagogical context"
+    cultural_impact:
+      summary: >
+        This passage exemplifies the huehuetlahtolli tradition — the formal 'words of the
+        elders' that constituted the core of Aztec moral and civic education. Delivered at
+        key life stages (here, addressing a child), these speeches combined ethical instruction,
+        theological reflection, and oratorical performance. The invocation of tloque nahuaque
+        ('the one near and nigh') situates ordinary human life within a sacred framework,
+        while the instruction to 'be educated and wise in speech' reflects the Aztec ideal
+        of the cultivated person (in ixtli in yollotl, 'face and heart').
+      themes:
+        - "Aztec education and the calmecac institution"
+        - "Huehuetlahtolli as ethical formation and oratory"
+        - "The divine epithet tloque nahuaque and Nahuatl theology"
+        - "Speech as moral and intellectual virtue"
+        - "Social hierarchy (macehualli vs. pipiltin) and merit"
+      connections:
+        - "Florentine Codex Book VI as the primary source of huehuetlahtolli"
+        - "Calmecac (priestly school) and telpochcalli (warrior school) educational systems"
+        - "León-Portilla's argument for Nahuatl philosophical monotheism in tloque nahuaque"
+        - "Comparative: Confucian self-cultivation discourse and Cicero's De Officiis on education"
+    translation_reference: "My precious child, you are a deserving person — you are deserving before the one who is near and nigh. Be educated, be wise in speech; for in your living upon the earth, you are not without worth."
+    translation_checklist:
+      - "Renders 'macehualtzintli' with its sense of moral desert/merit, not merely social class"
+      - "Translates 'tloque nahuaque' as an omnipresent divine presence, not a proper name"
+      - "Preserves the dual imperative 'be educated AND be wise in speech'"
+      - "Translator's note addresses the reverential register of the vocative or the concept of tloque nahuaque"

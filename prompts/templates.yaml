@@ -1,0 +1,78 @@
+key_term_identification:
+  user: |
+    The following passage is from {source_line}:
+
+    {text}{romanization_line}
+    Identify the most philologically significant terms in this passage.
+    For each term, provide:
+    1. The term as it appears in the text and its lemma (dictionary headword form)
+    2. Its primary meaning in this specific context
+    3. Any secondary, technical, or culturally specific meanings relevant to {language} scholarship
+    4. Why this term is significant for interpreting the passage as a whole
+
+    List between 3 and 6 terms. Do not include common function words unless they carry
+    exceptional philological weight in this particular context.
+
+contextual_definition:
+  user: |
+    The following passage is from {source_line}:
+
+    {text}{romanization_line}
+    The term "{target_term}" (lemma: {target_lemma}) appears in this passage.
+
+    Provide a contextual definition that:
+    1. States the term's meaning specifically as used here — not merely the dictionary gloss
+    2. Explains how its meaning in this passage differs from, extends, or restricts its standard definition
+    3. Identifies any technical, religious, legal, or philosophical register it carries in {language} scholarship
+    4. Notes any significant translation difficulties for modern readers
+
+    Limit your response to 150–250 words.
+
+morphological_analysis:
+  user: |
+    The following passage is from {source_line}:
+
+    {text}{romanization_line}
+    Provide a morphological analysis of the following forms from this passage:
+    {target_forms_list}
+
+    For each form, provide:
+    - The lemma (dictionary/citation form)
+    - Part of speech
+    - All relevant grammatical categories (e.g., case, number, gender for nouns;
+      tense, aspect, mood, person, number, voice for verbs; etc.)
+    - Its syntactic role in the passage
+    - Any morphological complexity worth noting (irregular formation, sandhi, vowel
+      harmony, agglutinative prefixation, etc.)
+
+    Use standard philological abbreviations where appropriate.
+
+cultural_impact:
+  user: |
+    Consider this passage from {source_line}:
+
+    {text}{romanization_line}
+    As a specialist in {language} language and culture, assess:
+    1. What is the cultural or intellectual significance of this passage within its own
+       historical moment?
+    2. What broader themes does it engage — religious, political, philosophical, literary?
+    3. What specific connections does it have to other texts, traditions, or historical
+       events that a well-read specialist would note?
+    4. How has reception of this passage shaped later scholarship, culture, or tradition?
+
+    Structure your response as a brief scholarly note of 200–350 words. Avoid generalities;
+    be specific about authors, traditions, genres, and historical periods.
+
+translation:
+  user: |
+    Translate the following passage from {language}:
+
+    {text}{romanization_line}
+    Source: {source_line}
+
+    Provide:
+    1. A fluent English translation that preserves the register and tone of the original
+    2. A brief translator's note (2–4 sentences) explaining any significant choices,
+       interpretive decisions, or unresolvable ambiguities you encountered
+
+    Do not add explanatory footnotes or commentary beyond the translator's note.
